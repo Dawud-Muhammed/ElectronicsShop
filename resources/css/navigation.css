@@ -1,0 +1,289 @@
+.masthead,
+.footer {
+    width: 100%;
+    max-width: var(--width);
+    margin: auto;
+    padding: 0 var(--gutter);
+}
+.masthead {
+    position: relative;
+    z-index: 10;
+    background: #101011;
+}
+.topbar,
+.masthead nav,
+.wordmark,
+.actions,
+.branch-picker,
+.model-search,
+.masthead nav a,
+.benefits,
+.benefits a {
+    display: flex;
+    align-items: center;
+}
+.topbar {
+    gap: clamp(18px, 3.2vw, 64px);
+    padding: clamp(17px, 1.48vw, 27px) 0;
+}
+.wordmark {
+    font-weight: 900;
+    letter-spacing: -0.055em;
+    font-size: clamp(22px, 2.14vw, 36px);
+    gap: 0.32em;
+    line-height: 1.25;
+}
+.wordmark span,
+.branch-picker span {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.topbar .wordmark {
+    max-width: 33%;
+}
+.wordmark svg,
+.wordmark img {
+    width: 1.5em;
+    height: 1.32em;
+    color: var(--accent);
+    object-fit: contain;
+}
+.model-search {
+    border-radius: 50px;
+    flex: 1;
+    border: 1px solid #ffffff3d;
+    background: linear-gradient(100deg, #ffffff17, #ffffff0e);
+    box-shadow: inset 0 2px 3px #0004;
+}
+.model-search button {
+    display: grid;
+    place-items: center;
+    padding: 0 0.7rem 0 1.1rem;
+}
+.model-search input[type="search"],
+.model-search input[type="search"]:focus {
+    background: none;
+    box-shadow: none;
+    border: none;
+    padding-left: 0;
+    min-height: 44px;
+}
+.model-search:focus-within {
+    border-color: var(--accent);
+}
+.model-search input::placeholder {
+    color: #ddd;
+}
+.branch-picker {
+    position: relative;
+    flex-direction: row;
+    gap: 0.55rem;
+    align-items: center;
+    font-size: clamp(14px, 1.2vw, 18px);
+    font-weight: 700;
+    max-width: 17%;
+}
+.branch-picker select {
+    position: absolute;
+    inset: 50% 0 auto;
+    transform: translateY(-50%);
+    opacity: 0;
+    cursor: pointer;
+}
+.branch-picker:focus-within {
+    outline: 2px solid var(--accent);
+    outline-offset: 6px;
+}
+.branch-picker svg:first-child {
+    width: 21px;
+}
+.actions {
+    position: relative;
+    gap: clamp(4px, 1.3vw, 24px);
+}
+.actions:before {
+    content: "";
+    position: absolute;
+    left: max(-2vw, -34px);
+    width: 1px;
+    height: 70%;
+    background: var(--line);
+}
+.actions svg {
+    height: clamp(21px, 1.72vw, 28px);
+    width: auto;
+}
+.masthead nav {
+    border-block: 1px solid var(--line);
+    gap: clamp(18px, 3.4vw, 66px);
+    font-size: clamp(14px, 1.15vw, 18px);
+    font-weight: 610;
+    letter-spacing: -0.02em;
+}
+.masthead nav a {
+    gap: 8px;
+    padding: clamp(12px, 1vw, 19px) 0;
+}
+.masthead nav a:nth-child(5) {
+    margin-left: auto;
+}
+.masthead .current,
+.benefits svg {
+    color: var(--accent);
+}
+.hamburger {
+    display: none;
+}
+.announce {
+    font-weight: 580;
+    background: var(--accent);
+    color: black;
+    text-align: center;
+    padding: 0.4rem;
+}
+.footer {
+    padding-bottom: 1.4rem;
+}
+.benefits {
+    justify-content: space-around;
+    padding: clamp(36px, 4vw, 64px) 0 30px;
+    border-bottom: 1px solid var(--line);
+}
+.benefits a {
+    justify-content: center;
+    gap: 0.85em;
+    flex: 1;
+    font-weight: 720;
+    letter-spacing: -0.035em;
+    font-size: clamp(17px, 1.65vw, 27px);
+}
+.benefits svg {
+    width: 1.7em;
+    height: 1.7em;
+    stroke-width: 1.7;
+}
+.benefits a + a {
+    border-left: 1px solid var(--line);
+}
+.footlinks {
+    padding: 26px 0 16px;
+}
+.footlinks .row {
+    gap: 1.5rem;
+}
+.footlinks .wordmark {
+    font-size: clamp(20px, 1.8vw, 28px);
+}
+@media (max-width: 880px) {
+    .topbar {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 12px 8px;
+        padding: 14px 0;
+    }
+    .topbar .wordmark {
+        max-width: none;
+        font-size: clamp(18px, 4vw, 24px);
+    }
+    .hamburger {
+        display: flex;
+        min-width: 28px;
+    }
+    .actions {
+        grid-row: 1;
+        grid-column: 3;
+    }
+    .actions:before {
+        display: none;
+    }
+    .model-search {
+        grid-row: 2;
+        grid-column: 1/3;
+    }
+    .branch-picker {
+        grid-row: 2;
+        grid-column: 3;
+        justify-self: center;
+        max-width: 100%;
+        gap: 0.24rem;
+        font-size: 14px;
+    }
+    .masthead nav {
+        display: none;
+        position: absolute;
+        left: var(--gutter);
+        right: var(--gutter);
+        top: 100%;
+        padding: 14px 24px;
+        background: #202023;
+        border: 1px solid var(--line);
+        box-shadow: 0 20px 42px #000a;
+        border-radius: 16px;
+    }
+    .masthead nav.expanded {
+        display: block;
+    }
+    .masthead nav a + a {
+        border-top: 1px solid var(--line);
+    }
+    .actions .icn {
+        min-width: 31px;
+    }
+    .actions svg {
+        height: 19px;
+    }
+    .model-search input[type="search"] {
+        min-height: 39px;
+        font-size: 14px;
+    }
+    .model-search button {
+        padding: 0 8px 0 12px;
+    }
+    .model-search svg {
+        width: 17px;
+    }
+    .benefits a {
+        font-size: 14px;
+        text-align: center;
+        flex-direction: column;
+        gap: 8px;
+        padding: 0 6px;
+        line-height: 1.2;
+    }
+    .footlinks .row {
+        gap: 12px 20px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 450px) {
+    .model-search input::placeholder {
+        color: transparent;
+    }
+    .model-search:has(input:placeholder-shown):not(:focus-within):after {
+        content: "Search products";
+        position: absolute;
+        left: calc(var(--gutter) + 40px);
+        font-size: 14px;
+        pointer-events: none;
+        color: #cccccf;
+    }
+    .topbar .wordmark {
+        font-size: clamp(15px, 4.55vw, 19px);
+    }
+    .topbar .wordmark svg {
+        width: 1.2em;
+    }
+    .topbar {
+        column-gap: 6px;
+    }
+    .branch-picker svg:first-child {
+        width: 17px;
+    }
+    .actions {
+        gap: 1px;
+    }
+    .benefits a {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,605 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img">
+  <title>Type K75 mechanical keyboard</title>
+  <defs>
+    <linearGradient id="titanium" >
+      <stop offset="0.000" stop-color="#f0ede8"/>
+      <stop offset="0.040" stop-color="#8b8987"/>
+      <stop offset="0.120" stop-color="#656464"/>
+      <stop offset="0.270" stop-color="#c8c6c3"/>
+      <stop offset="0.340" stop-color="#f2f1f1"/>
+      <stop offset="0.490" stop-color="#a5a6a7"/>
+      <stop offset="0.800" stop-color="#5a5958"/>
+      <stop offset="0.930" stop-color="#313134"/>
+      <stop offset="0.980" stop-color="#6d6763"/>
+      <stop offset="1.000" stop-color="#dcd6cb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#c6c9cb"/>
+      <stop offset="0.200" stop-color="#272628"/>
+      <stop offset="0.440" stop-color="#575554"/>
+      <stop offset="0.650" stop-color="#0a0a0c"/>
+      <stop offset="0.850" stop-color="#222227"/>
+      <stop offset="1.000" stop-color="#938882"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#a2a3a7"/>
+      <stop offset="0.060" stop-color="#444447"/>
+      <stop offset="0.290" stop-color="#323234"/>
+      <stop offset="0.690" stop-color="#212123"/>
+      <stop offset="0.950" stop-color="#131214"/>
+      <stop offset="1.000" stop-color="#403b3a"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#737376"/>
+      <stop offset="0.080" stop-color="#38393c"/>
+      <stop offset="0.380" stop-color="#161617"/>
+      <stop offset="0.780" stop-color="#08080a"/>
+      <stop offset="0.940" stop-color="#19191c"/>
+      <stop offset="1.000" stop-color="#686666"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#ffe3b3"/>
+      <stop offset="0.160" stop-color="#ff931e"/>
+      <stop offset="0.570" stop-color="#ff6800"/>
+      <stop offset="0.870" stop-color="#d53f00"/>
+      <stop offset="1.000" stop-color="#7f2604"/>
+    </linearGradient>
+    <linearGradient id="beam" >
+      <stop offset="0.000" stop-color="#ff6900" stop-opacity="0"/>
+      <stop offset="0.200" stop-color="#ff6900" stop-opacity="0.56"/>
+      <stop offset="0.500" stop-color="#ffb46b"/>
+      <stop offset="0.770" stop-color="#ff6900" stop-opacity="0.75"/>
+      <stop offset="1.000" stop-color="#ff6900" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="plastic" cx=".3" cy=".07" r=".95">
+      <stop offset="0.000" stop-color="#777676"/>
+      <stop offset="0.250" stop-color="#4f4f51"/>
+      <stop offset="0.610" stop-color="#29292c"/>
+      <stop offset="0.870" stop-color="#171718"/>
+      <stop offset="1.000" stop-color="#292728"/>
+    </radialGradient>
+    <radialGradient id="chrome" >
+      <stop offset="0.000" stop-color="#eee"/>
+      <stop offset="0.380" stop-color="#efefef"/>
+      <stop offset="0.670" stop-color="#b6b5b2"/>
+      <stop offset="0.850" stop-color="#48474a"/>
+      <stop offset="0.940" stop-color="#161618"/>
+      <stop offset="1.000" stop-color="#89888a"/>
+    </radialGradient>
+    <radialGradient id="void" >
+      <stop offset="0.000" stop-color="#020204"/>
+      <stop offset="0.820" stop-color="#070708"/>
+      <stop offset="0.950" stop-color="#252526"/>
+      <stop offset="1.000" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="0.500" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1.000" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#a8a7a4"/>
+      <stop offset="0.100" stop-color="#747574"/>
+      <stop offset="0.750" stop-color="#505052"/>
+      <stop offset="1.000" stop-color="#6c6b6a"/>
+    </linearGradient>
+    <linearGradient id="darkcap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#777778"/>
+      <stop offset="0.120" stop-color="#38383a"/>
+      <stop offset="0.700" stop-color="#1e1e20"/>
+      <stop offset="1.000" stop-color="#434345"/>
+    </linearGradient>
+    <linearGradient id="side" >
+      <stop offset="0.000" stop-color="#07070a"/>
+      <stop offset="0.780" stop-color="#171719"/>
+      <stop offset="1.000" stop-color="#595859"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(321 316) rotate(-25) skewX(14) scale(.93 .97) translate(-256 -110)">
+    <rect x="-16" y="-5" width="542" height="249" rx="16" fill="url(#edge)" stroke="#292929" stroke-width="2"/>
+    <rect x="-16" y="-9" width="542" height="244" rx="16" fill="#111113" stroke="url(#beam)" stroke-width="3"/>
+    <rect x="-17" y="-16" width="542" height="239" rx="16" fill="url(#shell)" stroke="url(#titanium)" stroke-width="3"/>
+    <rect x="-8" y="-8" width="524" height="222" rx="8" fill="#0a0a0b"/>
+    <g font-family="Arial,sans-serif" font-weight="600" text-anchor="middle">
+      <g transform="translate(32 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="#953601"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#fire)" stroke="#ffc07b" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#2a0f06">Esc</text>
+      </g>
+      <g transform="translate(81.6 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F1</text>
+      </g>
+      <g transform="translate(113.6 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F2</text>
+      </g>
+      <g transform="translate(145.6 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F3</text>
+      </g>
+      <g transform="translate(177.6 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F4</text>
+      </g>
+      <g transform="translate(227.2 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F5</text>
+      </g>
+      <g transform="translate(259.2 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F6</text>
+      </g>
+      <g transform="translate(291.20000000000005 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F7</text>
+      </g>
+      <g transform="translate(323.20000000000005 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F8</text>
+      </g>
+      <g transform="translate(372.80000000000007 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F9</text>
+      </g>
+      <g transform="translate(404.80000000000007 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">F10</text>
+      </g>
+      <g transform="translate(436.80000000000007 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">F11</text>
+      </g>
+      <g transform="translate(468.80000000000007 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">F12</text>
+      </g>
+      <g transform="translate(500.80000000000007 0)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">Del</text>
+      </g>
+      <g transform="translate(0 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">~</text>
+      </g>
+      <g transform="translate(32 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">1</text>
+      </g>
+      <g transform="translate(64 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">2</text>
+      </g>
+      <g transform="translate(96 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">3</text>
+      </g>
+      <g transform="translate(128 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">4</text>
+      </g>
+      <g transform="translate(160 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">5</text>
+      </g>
+      <g transform="translate(192 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">6</text>
+      </g>
+      <g transform="translate(224 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">7</text>
+      </g>
+      <g transform="translate(256 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">8</text>
+      </g>
+      <g transform="translate(288 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">9</text>
+      </g>
+      <g transform="translate(320 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">0</text>
+      </g>
+      <g transform="translate(352 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">-</text>
+      </g>
+      <g transform="translate(384 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">=</text>
+      </g>
+      <g transform="translate(416 34)">
+        <rect y="4" width="61" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="61" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="58" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="29" y="17" font-size="11" fill="#e4e3e2">←</text>
+      </g>
+      <g transform="translate(480 34)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">Home</text>
+      </g>
+      <g transform="translate(0 68)">
+        <rect y="4" width="45" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="45" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="42" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="21" y="17" font-size="8" fill="#e4e3e2">Tab</text>
+      </g>
+      <g transform="translate(48 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">Q</text>
+      </g>
+      <g transform="translate(80 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">W</text>
+      </g>
+      <g transform="translate(112 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">E</text>
+      </g>
+      <g transform="translate(144 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">R</text>
+      </g>
+      <g transform="translate(176 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">T</text>
+      </g>
+      <g transform="translate(208 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">Y</text>
+      </g>
+      <g transform="translate(240 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">U</text>
+      </g>
+      <g transform="translate(272 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">I</text>
+      </g>
+      <g transform="translate(304 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">O</text>
+      </g>
+      <g transform="translate(336 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">P</text>
+      </g>
+      <g transform="translate(368 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">[</text>
+      </g>
+      <g transform="translate(400 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">]</text>
+      </g>
+      <g transform="translate(432 68)">
+        <rect y="4" width="45" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="45" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="42" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="21" y="17" font-size="11" fill="#e4e3e2">\</text>
+      </g>
+      <g transform="translate(480 68)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">PgUp</text>
+      </g>
+      <g transform="translate(0 102)">
+        <rect y="4" width="53" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="53" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="50" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="25" y="17" font-size="8" fill="#e4e3e2">Caps</text>
+      </g>
+      <g transform="translate(56 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">A</text>
+      </g>
+      <g transform="translate(88 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">S</text>
+      </g>
+      <g transform="translate(120 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">D</text>
+      </g>
+      <g transform="translate(152 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">F</text>
+      </g>
+      <g transform="translate(184 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">G</text>
+      </g>
+      <g transform="translate(216 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">H</text>
+      </g>
+      <g transform="translate(248 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">J</text>
+      </g>
+      <g transform="translate(280 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">K</text>
+      </g>
+      <g transform="translate(312 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">L</text>
+      </g>
+      <g transform="translate(344 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">;</text>
+      </g>
+      <g transform="translate(376 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">“</text>
+      </g>
+      <g transform="translate(408 102)">
+        <rect y="4" width="69" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="69" height="34" rx="4" fill="#953601"/>
+        <rect x="0" width="66" height="26" rx="4" fill="url(#fire)" stroke="#ffc07b" stroke-width=".65"/>
+        <text x="33" y="17" font-size="8" fill="#2a0f06">Enter</text>
+      </g>
+      <g transform="translate(480 102)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">PgDn</text>
+      </g>
+      <g transform="translate(0 136)">
+        <rect y="4" width="69" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="69" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="66" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="33" y="17" font-size="8" fill="#e4e3e2">Shift</text>
+      </g>
+      <g transform="translate(72 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">Z</text>
+      </g>
+      <g transform="translate(104 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">X</text>
+      </g>
+      <g transform="translate(136 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">C</text>
+      </g>
+      <g transform="translate(168 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">V</text>
+      </g>
+      <g transform="translate(200 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">B</text>
+      </g>
+      <g transform="translate(232 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">N</text>
+      </g>
+      <g transform="translate(264 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">M</text>
+      </g>
+      <g transform="translate(296 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">,</text>
+      </g>
+      <g transform="translate(328 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">.</text>
+      </g>
+      <g transform="translate(360 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">/</text>
+      </g>
+      <g transform="translate(392 136)">
+        <rect y="4" width="53" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="53" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="50" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="25" y="17" font-size="8" fill="#e4e3e2">Shift</text>
+      </g>
+      <g transform="translate(448 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="#953601"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#fire)" stroke="#ffc07b" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#2a0f06">↑</text>
+      </g>
+      <g transform="translate(480 136)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">End</text>
+      </g>
+      <g transform="translate(0 170)">
+        <rect y="4" width="37" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="37" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="34" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="17" y="17" font-size="8" fill="#e4e3e2">Ctrl</text>
+      </g>
+      <g transform="translate(40 170)">
+        <rect y="4" width="37" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="37" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="34" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="17" y="17" font-size="11" fill="#e4e3e2">Fn</text>
+      </g>
+      <g transform="translate(80 170)">
+        <rect y="4" width="37" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="37" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="34" height="26" rx="4" fill="url(#cap)" stroke="#737376" stroke-width=".65"/>
+        <text x="17" y="17" font-size="8" fill="#e4e3e2">Alt</text>
+      </g>
+      <g transform="translate(120 170)">
+        <rect y="4" width="197" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="197" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="194" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="97" y="17" font-size="11" fill="#e4e3e2">
+        </text>
+      </g>
+      <g transform="translate(320 170)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">Alt</text>
+      </g>
+      <g transform="translate(352 170)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#e4e3e2">Fn</text>
+      </g>
+      <g transform="translate(384 170)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="url(#side)"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#darkcap)" stroke="#737376" stroke-width=".65"/>
+        <text x="13" y="17" font-size="8" fill="#e4e3e2">Ctrl</text>
+      </g>
+      <g transform="translate(416 170)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="#953601"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#fire)" stroke="#ffc07b" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#2a0f06">←</text>
+      </g>
+      <g transform="translate(448 170)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="#953601"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#fire)" stroke="#ffc07b" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#2a0f06">↓</text>
+      </g>
+      <g transform="translate(480 170)">
+        <rect y="4" width="29" height="33" rx="5" fill="#030304"/>
+        <rect x="-1" width="29" height="34" rx="4" fill="#953601"/>
+        <rect x="0" width="26" height="26" rx="4" fill="url(#fire)" stroke="#ffc07b" stroke-width=".65"/>
+        <text x="13" y="17" font-size="11" fill="#2a0f06">→</text>
+      </g>
+    </g>
+    <g transform="translate(14 14)">
+      <circle r="16" fill="#050505" stroke="none" stroke-width="1"/>
+      <circle r="14" fill="url(#fire)" stroke="none" stroke-width="1"/>
+      <circle r="11" fill="url(#titanium)" stroke="none" stroke-width="1"/>
+      <path d="M0 -6v-5" stroke="#202020" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

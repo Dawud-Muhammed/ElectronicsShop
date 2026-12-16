@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img">
+  <title>Aero Beat portable stereo speaker</title>
+  <defs>
+    <linearGradient id="titanium" >
+      <stop offset="0.000" stop-color="#f0ede8"/>
+      <stop offset="0.040" stop-color="#8b8987"/>
+      <stop offset="0.120" stop-color="#656464"/>
+      <stop offset="0.270" stop-color="#c8c6c3"/>
+      <stop offset="0.340" stop-color="#f2f1f1"/>
+      <stop offset="0.490" stop-color="#a5a6a7"/>
+      <stop offset="0.800" stop-color="#5a5958"/>
+      <stop offset="0.930" stop-color="#313134"/>
+      <stop offset="0.980" stop-color="#6d6763"/>
+      <stop offset="1.000" stop-color="#dcd6cb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#c6c9cb"/>
+      <stop offset="0.200" stop-color="#272628"/>
+      <stop offset="0.440" stop-color="#575554"/>
+      <stop offset="0.650" stop-color="#0a0a0c"/>
+      <stop offset="0.850" stop-color="#222227"/>
+      <stop offset="1.000" stop-color="#938882"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#a2a3a7"/>
+      <stop offset="0.060" stop-color="#444447"/>
+      <stop offset="0.290" stop-color="#323234"/>
+      <stop offset="0.690" stop-color="#212123"/>
+      <stop offset="0.950" stop-color="#131214"/>
+      <stop offset="1.000" stop-color="#403b3a"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#737376"/>
+      <stop offset="0.080" stop-color="#38393c"/>
+      <stop offset="0.380" stop-color="#161617"/>
+      <stop offset="0.780" stop-color="#08080a"/>
+      <stop offset="0.940" stop-color="#19191c"/>
+      <stop offset="1.000" stop-color="#686666"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#ffe3b3"/>
+      <stop offset="0.160" stop-color="#ff931e"/>
+      <stop offset="0.570" stop-color="#ff6800"/>
+      <stop offset="0.870" stop-color="#d53f00"/>
+      <stop offset="1.000" stop-color="#7f2604"/>
+    </linearGradient>
+    <linearGradient id="beam" >
+      <stop offset="0.000" stop-color="#ff6900" stop-opacity="0"/>
+      <stop offset="0.200" stop-color="#ff6900" stop-opacity="0.56"/>
+      <stop offset="0.500" stop-color="#ffb46b"/>
+      <stop offset="0.770" stop-color="#ff6900" stop-opacity="0.75"/>
+      <stop offset="1.000" stop-color="#ff6900" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="plastic" cx=".3" cy=".07" r=".95">
+      <stop offset="0.000" stop-color="#777676"/>
+      <stop offset="0.250" stop-color="#4f4f51"/>
+      <stop offset="0.610" stop-color="#29292c"/>
+      <stop offset="0.870" stop-color="#171718"/>
+      <stop offset="1.000" stop-color="#292728"/>
+    </radialGradient>
+    <radialGradient id="chrome" >
+      <stop offset="0.000" stop-color="#eee"/>
+      <stop offset="0.380" stop-color="#efefef"/>
+      <stop offset="0.670" stop-color="#b6b5b2"/>
+      <stop offset="0.850" stop-color="#48474a"/>
+      <stop offset="0.940" stop-color="#161618"/>
+      <stop offset="1.000" stop-color="#89888a"/>
+    </radialGradient>
+    <radialGradient id="void" >
+      <stop offset="0.000" stop-color="#020204"/>
+      <stop offset="0.820" stop-color="#070708"/>
+      <stop offset="0.950" stop-color="#252526"/>
+      <stop offset="1.000" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="0.500" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1.000" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="8" height="12">
+      <path d="M0 0h8v12H0z" fill="#121214"/>
+      <path d="M0 -3l4 6 4-6 M0 9l4-6 4 6 M0 9l4 6 4-6" fill="none" stroke="#8a8988" stroke-width="1.6"/>
+      <path d="M-4 3h16M-4 9h16" stroke="#77787a" stroke-width="1.7"/>
+    </pattern>
+    <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#b7b8b9"/>
+      <stop offset="0.080" stop-color="#4d4d4f"/>
+      <stop offset="0.210" stop-color="#111113"/>
+      <stop offset="0.370" stop-color="#535357"/>
+      <stop offset="0.580" stop-color="#242426"/>
+      <stop offset="0.750" stop-color="#09090b"/>
+      <stop offset="0.950" stop-color="#262427"/>
+      <stop offset="1.000" stop-color="#a97851"/>
+    </linearGradient>
+    <linearGradient id="grille" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#000000" stop-opacity=".53"/>
+      <stop offset="0.170" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="0.300" stop-color="#ffffff" stop-opacity=".3"/>
+      <stop offset="0.620" stop-color="#080808" stop-opacity=".41"/>
+      <stop offset="0.830" stop-color="#080808" stop-opacity=".87"/>
+      <stop offset="1.000" stop-color="#a47851" stop-opacity=".31"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-23 320 320)">
+    <rect x="52" y="167" width="537" height="314" rx="120" fill="url(#cloth)" stroke="url(#edge)" stroke-width="4"/>
+    <path d="M168 167Q86 173 86 320Q86 465 171 479" fill="none" stroke="#111113" stroke-width="10"/>
+    <path d="M170 168Q91 180 91 320T177 477" fill="none" stroke="url(#fire)" stroke-width="5"/>
+    <path id="net" d="M181 168L502 168C392 198 396 445 502 479H178C71 466 69 184 181 168" fill="url(#mesh)"/>
+    <use href="#net" fill="url(#grille)" opacity=".25"/>
+    <path d="M181 168L502 168C392 198 396 445 502 479H178C71 466 69 184 181 168" fill="url(#grille)"/>
+    <g transform="translate(305 313)">
+      <rect x="-71" y="-34" width="142" height="73" rx="10" fill="#0a090a"/>
+      <rect x="-71" y="-35" width="142" height="68" rx="10" fill="url(#fire)" stroke="#f48427" stroke-width="2"/>
+      <text x="0" y="13" font-weight="900" font-family="Arial,sans-serif" text-anchor="middle" font-size="38" letter-spacing="3" fill="#190e06">AERO</text>
+    </g>
+    <g transform="translate(200 194) skewX(-23) scale(1 .76)">
+      <rect x="-11" y="-15" width="218" height="37" rx="19" fill="url(#shell)" stroke="#aaa" stroke-width="1"/>
+      <path d="M8 4h19m38 -10v20L79 4ZM114 4h20m-10 -10v20M180 1a9 9 0 1 1 -10 0m5 -5v9" fill="none" stroke="#dadada" stroke-linecap="round" stroke-width="3"/>
+    </g>
+    <g transform="translate(507 323) scale(.6 1)">
+      <circle r="153" fill="url(#plastic)" stroke="url(#titanium)" stroke-width="3"/>
+      <circle r="140" fill="url(#black)" stroke="#101012" stroke-width="6"/>
+      <circle r="131" fill="url(#void)" stroke="url(#fire)" stroke-width="5"/>
+      <circle r="119" fill="none" stroke="url(#edge)" stroke-width="10"/>
+      <circle r="107" fill="url(#shell)" stroke="#080809" stroke-width="9"/>
+      <circle r="101" fill="none" stroke="#646466" stroke-width="2"/>
+      <circle r="33" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="35.65" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="38.3" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="40.95" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="43.6" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="46.25" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="48.9" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="51.55" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="54.2" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="56.849999999999994" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="59.5" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="62.15" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="64.8" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="67.44999999999999" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="70.1" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="72.75" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="75.4" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="78.05" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="80.69999999999999" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="83.35" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="86" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="88.65" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="91.3" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <circle r="93.94999999999999" fill="none" stroke="#1d1d1d" stroke-width="0.55"/>
+      <path d="M-44 33L-8 -39H15L-10 9H14L4 32ZM15 33L32 1L48 33Z" fill="#99989a"/>
+    </g>
+  </g>
+</svg>

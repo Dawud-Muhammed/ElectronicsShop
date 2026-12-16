@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img">
+  <title>Volt 65 W USB-C adapter</title>
+  <defs>
+    <linearGradient id="titanium" >
+      <stop offset="0.000" stop-color="#f0ede8"/>
+      <stop offset="0.040" stop-color="#8b8987"/>
+      <stop offset="0.120" stop-color="#656464"/>
+      <stop offset="0.270" stop-color="#c8c6c3"/>
+      <stop offset="0.340" stop-color="#f2f1f1"/>
+      <stop offset="0.490" stop-color="#a5a6a7"/>
+      <stop offset="0.800" stop-color="#5a5958"/>
+      <stop offset="0.930" stop-color="#313134"/>
+      <stop offset="0.980" stop-color="#6d6763"/>
+      <stop offset="1.000" stop-color="#dcd6cb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#c6c9cb"/>
+      <stop offset="0.200" stop-color="#272628"/>
+      <stop offset="0.440" stop-color="#575554"/>
+      <stop offset="0.650" stop-color="#0a0a0c"/>
+      <stop offset="0.850" stop-color="#222227"/>
+      <stop offset="1.000" stop-color="#938882"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#a2a3a7"/>
+      <stop offset="0.060" stop-color="#444447"/>
+      <stop offset="0.290" stop-color="#323234"/>
+      <stop offset="0.690" stop-color="#212123"/>
+      <stop offset="0.950" stop-color="#131214"/>
+      <stop offset="1.000" stop-color="#403b3a"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#737376"/>
+      <stop offset="0.080" stop-color="#38393c"/>
+      <stop offset="0.380" stop-color="#161617"/>
+      <stop offset="0.780" stop-color="#08080a"/>
+      <stop offset="0.940" stop-color="#19191c"/>
+      <stop offset="1.000" stop-color="#686666"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#ffe3b3"/>
+      <stop offset="0.160" stop-color="#ff931e"/>
+      <stop offset="0.570" stop-color="#ff6800"/>
+      <stop offset="0.870" stop-color="#d53f00"/>
+      <stop offset="1.000" stop-color="#7f2604"/>
+    </linearGradient>
+    <linearGradient id="beam" >
+      <stop offset="0.000" stop-color="#ff6900" stop-opacity="0"/>
+      <stop offset="0.200" stop-color="#ff6900" stop-opacity="0.56"/>
+      <stop offset="0.500" stop-color="#ffb46b"/>
+      <stop offset="0.770" stop-color="#ff6900" stop-opacity="0.75"/>
+      <stop offset="1.000" stop-color="#ff6900" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="plastic" cx=".3" cy=".07" r=".95">
+      <stop offset="0.000" stop-color="#777676"/>
+      <stop offset="0.250" stop-color="#4f4f51"/>
+      <stop offset="0.610" stop-color="#29292c"/>
+      <stop offset="0.870" stop-color="#171718"/>
+      <stop offset="1.000" stop-color="#292728"/>
+    </radialGradient>
+    <radialGradient id="chrome" >
+      <stop offset="0.000" stop-color="#eee"/>
+      <stop offset="0.380" stop-color="#efefef"/>
+      <stop offset="0.670" stop-color="#b6b5b2"/>
+      <stop offset="0.850" stop-color="#48474a"/>
+      <stop offset="0.940" stop-color="#161618"/>
+      <stop offset="1.000" stop-color="#89888a"/>
+    </radialGradient>
+    <radialGradient id="void" >
+      <stop offset="0.000" stop-color="#020204"/>
+      <stop offset="0.820" stop-color="#070708"/>
+      <stop offset="0.950" stop-color="#252526"/>
+      <stop offset="1.000" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="0.500" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1.000" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#b0aca6"/>
+      <stop offset="0.060" stop-color="#eae9e6"/>
+      <stop offset="0.180" stop-color="#efefee"/>
+      <stop offset="0.260" stop-color="#ffffff"/>
+      <stop offset="0.480" stop-color="#e7e5e3"/>
+      <stop offset="0.780" stop-color="#c7c5c4"/>
+      <stop offset="0.950" stop-color="#858183"/>
+      <stop offset="1.000" stop-color="#bbb2a6"/>
+    </linearGradient>
+    <linearGradient id="plug" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#938e8e"/>
+      <stop offset="0.180" stop-color="#e4e6e9"/>
+      <stop offset="0.270" stop-color="#ffffff"/>
+      <stop offset="0.720" stop-color="#595659"/>
+      <stop offset="0.860" stop-color="#262529"/>
+      <stop offset="1.000" stop-color="#8e898a"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#ffffff"/>
+      <stop offset="0.350" stop-color="#f5f4f1"/>
+      <stop offset="0.830" stop-color="#c7c5c2"/>
+      <stop offset="1.000" stop-color="#e6e4e0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 -22) rotate(-27 320 320)">
+    <g transform="translate(335 297) rotate(-15)">
+      <g transform="translate(0 0)">
+        <rect x="0" y="-17" width="253" height="34" rx="16" fill="url(#plug)" stroke="#656468"/>
+        <path d="M24 -17H140V17H24Z" fill="url(#ivory)"/>
+        <path d="M141 -17V17" stroke="#817d7d" stroke-width="2"/>
+      </g>
+      <g transform="translate(0 123)">
+        <rect x="0" y="-17" width="253" height="34" rx="16" fill="url(#plug)" stroke="#656468"/>
+        <path d="M24 -17H140V17H24Z" fill="url(#ivory)"/>
+        <path d="M141 -17V17" stroke="#817d7d" stroke-width="2"/>
+      </g>
+    </g>
+    <path d="M77 224L268 213Q314 214 343 240L391 273Q407 283 407 322L388 466Q383 508 348 509H139Q99 508 76 483L44 437Q34 417 34 380L36 270Q38 224 77 224" fill="url(#ivory)" stroke="#aaa6a4" stroke-width="2"/>
+    <path d="M300 221Q327 231 339 252Q357 268 360 295L363 463Q362 495 348 509" fill="none" stroke="#a09d9b" stroke-width="2"/>
+    <path d="M104 270L310 269Q338 269 341 297L341 457Q341 484 313 485L106 487Q76 487 75 456L73 302Q72 270 104 270" fill="url(#white)" stroke="#fff" stroke-width="2"/>
+    <rect x="145" y="353" width="125" height="41" rx="20.5" fill="#a9a6a3" stroke="#fff" stroke-width="3"/>
+    <rect x="149" y="356" width="117" height="34" rx="17" fill="url(#void)"/>
+    <rect x="171" y="367" width="74" height="10" rx="5" fill="url(#fire)"/>
+    <text x="207" y="436" fill="#575759" font-family="Arial,sans-serif" font-size="26" font-weight="bold" text-anchor="middle">65W</text>
+  </g>
+</svg>

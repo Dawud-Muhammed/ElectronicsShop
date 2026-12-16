@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img">
+  <title>Arc One home console and wireless controller</title>
+  <defs>
+    <linearGradient id="titanium" >
+      <stop offset="0.000" stop-color="#f0ede8"/>
+      <stop offset="0.040" stop-color="#8b8987"/>
+      <stop offset="0.120" stop-color="#656464"/>
+      <stop offset="0.270" stop-color="#c8c6c3"/>
+      <stop offset="0.340" stop-color="#f2f1f1"/>
+      <stop offset="0.490" stop-color="#a5a6a7"/>
+      <stop offset="0.800" stop-color="#5a5958"/>
+      <stop offset="0.930" stop-color="#313134"/>
+      <stop offset="0.980" stop-color="#6d6763"/>
+      <stop offset="1.000" stop-color="#dcd6cb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#c6c9cb"/>
+      <stop offset="0.200" stop-color="#272628"/>
+      <stop offset="0.440" stop-color="#575554"/>
+      <stop offset="0.650" stop-color="#0a0a0c"/>
+      <stop offset="0.850" stop-color="#222227"/>
+      <stop offset="1.000" stop-color="#938882"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#a2a3a7"/>
+      <stop offset="0.060" stop-color="#444447"/>
+      <stop offset="0.290" stop-color="#323234"/>
+      <stop offset="0.690" stop-color="#212123"/>
+      <stop offset="0.950" stop-color="#131214"/>
+      <stop offset="1.000" stop-color="#403b3a"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#737376"/>
+      <stop offset="0.080" stop-color="#38393c"/>
+      <stop offset="0.380" stop-color="#161617"/>
+      <stop offset="0.780" stop-color="#08080a"/>
+      <stop offset="0.940" stop-color="#19191c"/>
+      <stop offset="1.000" stop-color="#686666"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#ffe3b3"/>
+      <stop offset="0.160" stop-color="#ff931e"/>
+      <stop offset="0.570" stop-color="#ff6800"/>
+      <stop offset="0.870" stop-color="#d53f00"/>
+      <stop offset="1.000" stop-color="#7f2604"/>
+    </linearGradient>
+    <linearGradient id="beam" >
+      <stop offset="0.000" stop-color="#ff6900" stop-opacity="0"/>
+      <stop offset="0.200" stop-color="#ff6900" stop-opacity="0.56"/>
+      <stop offset="0.500" stop-color="#ffb46b"/>
+      <stop offset="0.770" stop-color="#ff6900" stop-opacity="0.75"/>
+      <stop offset="1.000" stop-color="#ff6900" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="plastic" cx=".3" cy=".07" r=".95">
+      <stop offset="0.000" stop-color="#777676"/>
+      <stop offset="0.250" stop-color="#4f4f51"/>
+      <stop offset="0.610" stop-color="#29292c"/>
+      <stop offset="0.870" stop-color="#171718"/>
+      <stop offset="1.000" stop-color="#292728"/>
+    </radialGradient>
+    <radialGradient id="chrome" >
+      <stop offset="0.000" stop-color="#eee"/>
+      <stop offset="0.380" stop-color="#efefef"/>
+      <stop offset="0.670" stop-color="#b6b5b2"/>
+      <stop offset="0.850" stop-color="#48474a"/>
+      <stop offset="0.940" stop-color="#161618"/>
+      <stop offset="1.000" stop-color="#89888a"/>
+    </radialGradient>
+    <radialGradient id="void" >
+      <stop offset="0.000" stop-color="#020204"/>
+      <stop offset="0.820" stop-color="#070708"/>
+      <stop offset="0.950" stop-color="#252526"/>
+      <stop offset="1.000" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="0.500" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1.000" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="8" height="12">
+      <path d="M0 0h8v12H0z" fill="#121214"/>
+      <path d="M0 -3l4 6 4-6 M0 9l4-6 4 6 M0 9l4 6 4-6" fill="none" stroke="#8a8988" stroke-width="1.6"/>
+      <path d="M-4 3h16M-4 9h16" stroke="#77787a" stroke-width="1.7"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#838487"/>
+      <stop offset="0.120" stop-color="#363637"/>
+      <stop offset="0.730" stop-color="#19191b"/>
+      <stop offset="1.000" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="side" >
+      <stop offset="0.000" stop-color="#1b1a1d"/>
+      <stop offset="0.080" stop-color="#313033"/>
+      <stop offset="0.830" stop-color="#101012"/>
+      <stop offset="1.000" stop-color="#535051"/>
+    </linearGradient>
+    <radialGradient id="pad" cx=".3" cy=".07" r=".95">
+      <stop offset="0.000" stop-color="#7f7f81"/>
+      <stop offset="0.340" stop-color="#454549"/>
+      <stop offset="0.700" stop-color="#232325"/>
+      <stop offset="0.910" stop-color="#111113"/>
+      <stop offset="1.000" stop-color="#564941"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(5 -8) rotate(-4 260 320)">
+    <path d="M83 89L329 45Q355 41 368 50L490 119L487 507L218 587L80 528Z" fill="url(#side)" stroke="url(#edge)" stroke-width="4"/>
+    <path d="M81 86L346 42L491 112L207 177Z" fill="url(#panel)" stroke="#8b8985" stroke-width="2"/>
+    <path d="M102 91L343 53L464 111L210 162Z" fill="url(#mesh)"/>
+    <path d="M78 92Q76 134 73 500Q70 528 87 532L215 590L210 176Z" fill="url(#side)" stroke="url(#edge)" stroke-width="3"/>
+    <path d="M205 177L485 114L484 520L210 588Z" fill="url(#panel)" stroke="url(#edge)" stroke-width="3"/>
+    <path d="M205 177L231 172L236 580L210 588Z" fill="#09090a"/>
+    <path d="M221 177L226 582" stroke="url(#fire)" stroke-width="6"/>
+    <path d="M247 170L472 121" fill="none" stroke="#b0afaf" stroke-width="1.7"/>
+    <path d="M152 163L154 485" stroke="#0a0a0a" stroke-width="13" stroke-dasharray="2 4" />
+    <circle cx="429" cy="191" r="18" fill="url(#void)" stroke="#ff7014" stroke-width="2.7"/>
+    <path d="M429 180V191m5 -6a8 8 0 1 1 -10 0" stroke="#fff" stroke-width="2" fill="none"/>
+    <g transform="translate(348 320) skewY(-11)">
+      <path d="M-44 33L-8 -39H15L-10 9H14L4 32ZM15 33L32 1L48 33Z" fill="#66666a"/>
+    </g>
+    <path d="M258 505l45 -11 M258 537l45 -11" stroke="#060607" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(421 461) rotate(9) scale(.87)">
+    <path d="M-181 -74Q-162 -149 -79 -115L78 -115Q159 -152 184 -74" fill="url(#black)" stroke="url(#titanium)" stroke-width="3"/>
+    <path id="handle" d="M-98 -105Q-166 -132 -192 -43Q-257 145 -187 156Q-157 166 -96 60Q-84 45 0 47Q79 43 94 60Q160 173 191 154Q251 131 192 -43Q163 -133 102 -105L66 -100H-54Z" fill="url(#black)" stroke="#070708" stroke-width="3"/>
+    <path d="M-98 -110Q-166 -137 -192 -53Q-243 116 -192 132Q-164 141 -117 54Q-80 21 -3 33Q72 27 117 54Q165 142 192 132Q243 116 192 -53Q162 -136 102 -110L66 -109H-54Z" fill="url(#pad)" stroke="url(#edge)" stroke-width="3"/>
+    <path d="M-72 -105H72L57 -42Q57 -37 49 -37H-51Q-58 -37 -59 -44Z" fill="url(#shell)" stroke="#070708" stroke-width="2"/>
+    <path d="M-51 -35H51" stroke="url(#beam)" stroke-width="3"/>
+    <g transform="translate(-60 21)">
+      <circle r="46" fill="url(#black)" stroke="#181819" stroke-width="2"/>
+      <circle r="39" fill="url(#void)" stroke="url(#fire)" stroke-width="2"/>
+      <g transform="translate(-3 -7)">
+        <circle r="30" fill="url(#plastic)" stroke="#050505" stroke-width="3"/>
+        <circle r="26" fill="none" stroke="#626264" stroke-width="1"/>
+        <circle r="24" fill="url(#void)" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <g transform="translate(60 21)">
+      <circle r="46" fill="url(#black)" stroke="#181819" stroke-width="2"/>
+      <circle r="39" fill="url(#void)" stroke="url(#fire)" stroke-width="2"/>
+      <g transform="translate(-3 -7)">
+        <circle r="30" fill="url(#plastic)" stroke="#050505" stroke-width="3"/>
+        <circle r="26" fill="none" stroke="#626264" stroke-width="1"/>
+        <circle r="24" fill="url(#void)" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <g transform="translate(-131 -43)">
+      <circle r="47" fill="url(#black)" stroke="none" stroke-width="1"/>
+      <path d="M-12 -36H12V-12H36V12H12V36H-12V12H-36V-12H-12Z" fill="url(#plastic)" stroke="#080808" stroke-width="3"/>
+    </g>
+    <g transform="translate(132 -43)">
+      <g transform="rotate(0) translate(0 -29)">
+        <circle r="17" fill="url(#black)" stroke="#060607" stroke-width="3"/>
+        <circle r="13" fill="url(#plastic)" stroke="none" stroke-width="1"/>
+        <circle r="5" fill="none" stroke="#e1e1e1" stroke-width="2"/>
+      </g>
+      <g transform="rotate(90) translate(0 -29)">
+        <circle r="17" fill="url(#black)" stroke="#060607" stroke-width="3"/>
+        <circle r="13" fill="url(#plastic)" stroke="none" stroke-width="1"/>
+        <circle r="5" fill="none" stroke="#e1e1e1" stroke-width="2"/>
+      </g>
+      <g transform="rotate(180) translate(0 -29)">
+        <circle r="17" fill="url(#black)" stroke="#060607" stroke-width="3"/>
+        <circle r="13" fill="url(#fire)" stroke="none" stroke-width="1"/>
+        <circle r="5" fill="none" stroke="#e1e1e1" stroke-width="2"/>
+      </g>
+      <g transform="rotate(270) translate(0 -29)">
+        <circle r="17" fill="url(#black)" stroke="#060607" stroke-width="3"/>
+        <circle r="13" fill="url(#plastic)" stroke="none" stroke-width="1"/>
+        <circle r="5" fill="none" stroke="#e1e1e1" stroke-width="2"/>
+      </g>
+    </g>
+    <circle cy="-10" r="10" fill="url(#fire)" stroke="#19191a" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img">
+  <title>Glide M1 wireless mouse</title>
+  <defs>
+    <linearGradient id="titanium" >
+      <stop offset="0.000" stop-color="#f0ede8"/>
+      <stop offset="0.040" stop-color="#8b8987"/>
+      <stop offset="0.120" stop-color="#656464"/>
+      <stop offset="0.270" stop-color="#c8c6c3"/>
+      <stop offset="0.340" stop-color="#f2f1f1"/>
+      <stop offset="0.490" stop-color="#a5a6a7"/>
+      <stop offset="0.800" stop-color="#5a5958"/>
+      <stop offset="0.930" stop-color="#313134"/>
+      <stop offset="0.980" stop-color="#6d6763"/>
+      <stop offset="1.000" stop-color="#dcd6cb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#c6c9cb"/>
+      <stop offset="0.200" stop-color="#272628"/>
+      <stop offset="0.440" stop-color="#575554"/>
+      <stop offset="0.650" stop-color="#0a0a0c"/>
+      <stop offset="0.850" stop-color="#222227"/>
+      <stop offset="1.000" stop-color="#938882"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#a2a3a7"/>
+      <stop offset="0.060" stop-color="#444447"/>
+      <stop offset="0.290" stop-color="#323234"/>
+      <stop offset="0.690" stop-color="#212123"/>
+      <stop offset="0.950" stop-color="#131214"/>
+      <stop offset="1.000" stop-color="#403b3a"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#737376"/>
+      <stop offset="0.080" stop-color="#38393c"/>
+      <stop offset="0.380" stop-color="#161617"/>
+      <stop offset="0.780" stop-color="#08080a"/>
+      <stop offset="0.940" stop-color="#19191c"/>
+      <stop offset="1.000" stop-color="#686666"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#ffe3b3"/>
+      <stop offset="0.160" stop-color="#ff931e"/>
+      <stop offset="0.570" stop-color="#ff6800"/>
+      <stop offset="0.870" stop-color="#d53f00"/>
+      <stop offset="1.000" stop-color="#7f2604"/>
+    </linearGradient>
+    <linearGradient id="beam" >
+      <stop offset="0.000" stop-color="#ff6900" stop-opacity="0"/>
+      <stop offset="0.200" stop-color="#ff6900" stop-opacity="0.56"/>
+      <stop offset="0.500" stop-color="#ffb46b"/>
+      <stop offset="0.770" stop-color="#ff6900" stop-opacity="0.75"/>
+      <stop offset="1.000" stop-color="#ff6900" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="plastic" cx=".3" cy=".07" r=".95">
+      <stop offset="0.000" stop-color="#777676"/>
+      <stop offset="0.250" stop-color="#4f4f51"/>
+      <stop offset="0.610" stop-color="#29292c"/>
+      <stop offset="0.870" stop-color="#171718"/>
+      <stop offset="1.000" stop-color="#292728"/>
+    </radialGradient>
+    <radialGradient id="chrome" >
+      <stop offset="0.000" stop-color="#eee"/>
+      <stop offset="0.380" stop-color="#efefef"/>
+      <stop offset="0.670" stop-color="#b6b5b2"/>
+      <stop offset="0.850" stop-color="#48474a"/>
+      <stop offset="0.940" stop-color="#161618"/>
+      <stop offset="1.000" stop-color="#89888a"/>
+    </radialGradient>
+    <radialGradient id="void" >
+      <stop offset="0.000" stop-color="#020204"/>
+      <stop offset="0.820" stop-color="#070708"/>
+      <stop offset="0.950" stop-color="#252526"/>
+      <stop offset="1.000" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.000" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="0.500" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1.000" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="coating" cx=".39" cy=".23" r=".72">
+      <stop offset="0.000" stop-color="#a3a3a5"/>
+      <stop offset="0.080" stop-color="#79797c"/>
+      <stop offset="0.260" stop-color="#4b4c4f"/>
+      <stop offset="0.640" stop-color="#242426"/>
+      <stop offset="0.800" stop-color="#141416"/>
+      <stop offset="0.940" stop-color="#333234"/>
+      <stop offset="1.000" stop-color="#111214"/>
+    </radialGradient>
+    <linearGradient id="wheel" >
+      <stop offset="0.000" stop-color="#09090a"/>
+      <stop offset="0.170" stop-color="#262627"/>
+      <stop offset="0.450" stop-color="#111113"/>
+      <stop offset="0.700" stop-color="#3e3e3e"/>
+      <stop offset="1.000" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="tail" >
+      <stop offset="0.000" stop-color="#afafb0"/>
+      <stop offset="0.120" stop-color="#636468"/>
+      <stop offset="0.340" stop-color="#16171a"/>
+      <stop offset="0.480" stop-color="#353539"/>
+      <stop offset="0.790" stop-color="#242325"/>
+      <stop offset="0.900" stop-color="#09090b"/>
+      <stop offset="1.000" stop-color="#966d4e"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-39 320 320)">
+    <path d="M147 157C168 39 348 -8 440 90C534 193 568 426 484 536C430 606 266 614 192 547C91 455 119 286 147 157Z" fill="url(#tail)" stroke="url(#edge)" stroke-width="4"/>
+    <path d="M156 121Q178 92 252 78L227 534Q127 490 122 373Q119 227 156 121" fill="url(#shell)"/>
+    <path d="M142 298Q106 405 191 497Q282 578 386 536Q511 491 489 306" fill="none" stroke="url(#beam)" stroke-width="7"/>
+    <path d="M236 52Q327 16 391 64C444 102 497 229 504 336C514 483 428 553 319 543C223 533 162 476 166 338Q173 202 184 142Q193 83 236 52" fill="url(#coating)" stroke="#09090a" stroke-width="4"/>
+    <path d="M180 159C203 25 361 17 409 84C481 185 482 233 488 274" fill="none" stroke="url(#titanium)" stroke-width="2.7"/>
+    <path d="M276 42C290 116 304 206 315 269M172 346Q263 210 486 250" fill="none" stroke="#050506" stroke-width="6"/>
+    <path d="M179 345Q258 222 489 255" fill="none" stroke="#777" stroke-width="1.4"/>
+    <g transform="translate(294 155) rotate(-10)">
+      <rect x="-34" y="-70" width="68" height="134" rx="34" fill="url(#void)" stroke="#727277" stroke-width="2"/>
+      <rect x="-29" y="-60" width="59" height="112" rx="29" fill="url(#fire)"/>
+      <rect x="-19" y="-59" width="38" height="113" rx="18" fill="url(#wheel)"/>
+      <path d="M-17 -50l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -44.4l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -38.8l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -33.2l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -27.6l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -22l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -16.400000000000006l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -10.800000000000004l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 -5.200000000000003l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 0.3999999999999986l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 6l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 11.599999999999994l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 17.19999999999999l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 22.799999999999997l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 28.39999999999999l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 34l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 39.599999999999994l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <path d="M-17 45.19999999999999l34 2" stroke="#77777a" stroke-width="1.3"/>
+      <rect x="-14" y="75" width="28" height="53" rx="14" fill="url(#shell)" stroke="#060608" stroke-width="2"/>
+    </g>
+    <g transform="translate(160 256) rotate(7)">
+      <rect x="-10" y="-57" width="19" height="126" rx="9.5" fill="#080809"/>
+      <rect x="-8" y="-54" width="14" height="57" rx="7" fill="url(#edge)"/>
+      <rect x="-8" y="7" width="14" height="57" rx="7" fill="url(#edge)"/>
+    </g>
+    <path d="M371 423L318 419L311 403L320 388L359 391M367 401L371 423L358 421L353 401Z" fill="none" stroke="#737176" stroke-width="7"/>
+  </g>
+</svg>
