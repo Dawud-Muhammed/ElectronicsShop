@@ -9,7 +9,7 @@ class CommerceSeeder extends Seeder
 {
     public function run(): void
     {
-        if (! app()->environment(['local', 'testing'])) {
+        if (! app()->environment(['local', 'testing', 'demo'])) {
             return;
         }
         foreach (DB::table('branches')->pluck('id') as $branch) {

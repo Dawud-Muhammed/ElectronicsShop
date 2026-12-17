@@ -11,6 +11,9 @@ use Illuminate\Http\Request;
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(web: __DIR__.'/../routes/web.php', commands: __DIR__.'/../routes/console.php', health: '/up')
     ->withMiddleware(function (Middleware $middleware): void {
+        if (app()->environment('demo')) {
+            $middleware->trustProxies(at: '*', headers: Request::HEADER_X_FORWARDED_FOR | Request::HEADER_X_FORWARDED_PROTO);
+        }
         $middleware->web(append: [CheckAccount::class, InertiaProps::class]);
         $middleware->alias(['desk' => RequireDesk::class]);
         $middleware->redirectGuestsTo(fn (Request $r) => $r->is('desk', 'desk/*') ? '/staff/login' : '/login');

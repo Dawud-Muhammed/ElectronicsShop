@@ -64,7 +64,8 @@ final class Access
         if ($user->email_otp) {
             return true;
         }
-        if (app()->environment(['local', 'testing']) && config('identity.demo_skip_otp')) {
+        $demoUser = app()->environment('demo') && str_ends_with($user->email, '@electronics.test');
+        if (($demoUser || app()->environment('local', 'testing')) && config('identity.demo_skip_otp')) {
             return false;
         }
 

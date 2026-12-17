@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\User;
+use App\Services\Access;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
@@ -13,7 +14,7 @@ class IdentitySeeder extends Seeder
     {
         DB::transaction(function () {
             $this->call([PermissionSeeder::class, RoleSeeder::class, AdminGrantSeeder::class]);
-            if (! app()->environment(['local', 'testing'])) {
+            if (! app()->environment(['local', 'testing', 'demo'])) {
                 $this->call(InitialAdminSeeder::class);
 
                 return;
@@ -26,7 +27,12 @@ class IdentitySeeder extends Seeder
                 ]);
             }
             $roles = DB::table('roles')->whereNotNull('template')->pluck('id', 'template');
-            $password = Hash::make(config('identity.demo_password'));
+            $secret = config('identity.demo_password');
+            $hosted = app()->environment('demo');
+            if ($hosted && (! is_string($secret) || strlen(trim($secret)) < 20 || strlen($secret) > 72 || str_contains($secret, chr(0)))) {
+                throw new \RuntimeException('Set HOSTED_DEMO_PASSWORD to a random value of 20–72 bytes before seeding.');
+            }
+            $password = Hash::make($secret);
             $demo = [
                 'owner' => ['Shop owner', 'owner', []],
                 'manager' => ['Sara Bekele', 'Branch manager', [0, 1]],
@@ -39,7 +45,12 @@ class IdentitySeeder extends Seeder
             ];
             foreach ($demo as $account => [$name,$kind,$locations]) {
                 $email = $account.'@electronics.test';
-                if (User::where('email', $email)->exists()) {
+                $existing = User::where('email', $email)->first();
+                if ($existing) {
+                    if ($hosted && ! Hash::check($secret, $existing->password)) {
+                        $existing->update(['password' => $password]);
+                        Access::invalidate($existing->id);
+                    }
                     continue;
                 }
                 $user = User::forceCreate([

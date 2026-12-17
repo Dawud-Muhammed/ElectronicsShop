@@ -9,7 +9,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $this->call(IdentitySeeder::class);
-        if (app()->environment(['local', 'testing'])) {
+        if (app()->environment(['local', 'testing', 'demo'])) {
             $this->call([StockSeeder::class, CommerceSeeder::class, DemoSalesSeeder::class]);
         }
     }

@@ -13,12 +13,12 @@ use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 
-/** Backdated example transactions for an empty local shop. Never reset a live ledger. */
+/** Backdated example transactions for an empty demo shop. Never reset a live ledger. */
 final class DemoSalesSeeder extends Seeder
 {
     public function run(): void
     {
-        if (! app()->environment('local') || ! config('identity.sample_sales') || DB::table('orders')->exists()) {
+        if (! app()->environment('local', 'demo') || ! config('identity.sample_sales') || DB::table('orders')->exists()) {
             return;
         }
 
