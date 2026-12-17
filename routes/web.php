@@ -2,8 +2,12 @@
 
 use App\Http\Controllers\BrandController;
 use App\Http\Controllers\StorefrontController;
+use App\Http\Controllers\TestMailController;
 use App\Http\Controllers\WorkspaceController;
 use Illuminate\Support\Facades\Route;
+
+Route::post('/desk/settings/test-email', TestMailController::class)
+    ->middleware(['auth', 'desk', 'throttle:1,1,test-mail-']);
 
 Route::get('/', [StorefrontController::class, 'store'])->name('home');
 foreach (['collection', 'bag', 'compare', 'wishlist', 'stores', 'support', 'policies', 'contact', 'deals', 'new'] as $path) {

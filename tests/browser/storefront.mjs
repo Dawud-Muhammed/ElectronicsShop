@@ -29,6 +29,7 @@ try {
         );
     await p.goto("/");
     await click("Orange");
+    assert.equal(await p.locator('footer a[href="/staff/login"]').count(), 0);
     assert.match(await p.getByRole("link", { name: "Shop Aero H1" }).getAttribute("href"), /variant=/);
     await click("Next model");
     await p.locator(".hero h1").filter({ hasText: "Capture" }).waitFor();

@@ -45,3 +45,9 @@ The tests rebuild a separate `electronics_test` database. To exercise a complete
 ## Before real use
 
 The launchers are local development tools. Use a new database, a unique app key, working mail, private file storage and tested backups for live data. Set `APP_ENV=production`, `APP_DEBUG=false` and the initial `ELECTRO_OWNER_NAME`, `ELECTRO_OWNER_EMAIL` and `ELECTRO_OWNER_PASSWORD` before seeding. Remove the bootstrap password afterwards. Configure branch details, payment accounts, customer policies, a scheduler, queue workers and storage links. Use genuine product photos and specifications. Transfer verification and delivery coordination are manual. The demo includes layered artwork, CSS perspective and pointer lighting with reduced-motion support.
+
+## Email on Vercel
+
+Set `GOOGLE_MAILER_CLIENT_ID`, `GOOGLE_MAILER_CLIENT_SECRET`, `GOOGLE_MAILER_REFRESH_TOKEN` and `MAIL_FROM_ADDRESS` as sensitive production variables. Use a Gmail account with the Gmail API enabled and a refresh token authorized for `gmail.send`. The sender address must match that account. Keep these credentials out of the repository and client bundle.
+
+The hosted demo uses in-memory mail during setup and Gmail for application requests. Reserved example domains such as `.test` cannot receive messages. Owners can open settings and select **Send test email** to check the configured sender’s inbox. Staff sign in directly at `/staff/login`.

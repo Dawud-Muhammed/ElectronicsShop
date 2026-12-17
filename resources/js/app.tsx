@@ -221,13 +221,11 @@ function Footer() {
                     <Link href="/contact">Contact</Link>
                     <Link href="/policies#privacy">Privacy</Link>
                     <Link href="/policies">Terms</Link>
-                    {user ? (
+                    {user && (
                         <>
                             <Inbox />
                             <Logout />
                         </>
-                    ) : (
-                        <Link href="/staff/login">Staff access</Link>
                     )}
                 </div>
             </div>

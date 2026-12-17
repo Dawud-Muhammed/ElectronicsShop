@@ -1,3 +1,4 @@
+import TestEmail from "../TestEmail";
 import { Head, Link, router, usePage } from "@inertiajs/react";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
@@ -288,6 +289,7 @@ export default function Settings({
                     <Undo2 size={16} /> Load live settings
                 </button>
             </header>
+            <TestEmail />
             <nav className="shop-sections row" aria-label="Configuration sections">
                 <label>
                     <Search size={16} />

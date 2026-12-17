@@ -2,6 +2,7 @@
 
 namespace App\Jobs;
 
+use App\Mail\GmailTransport;
 use App\Models\User;
 use App\Services\Access;
 use App\Services\Desk;
@@ -24,6 +25,9 @@ class SendNotice implements ShouldQueue
     {
         $n = DB::table('notices')->where('id', $this->notice)->whereNull('sent_at')->first();
         if (! $n || ! ($u = User::find($n->user_id)) || ! $u->active || ! $u->email) {
+            return;
+        }
+        if (config('mail.default') === 'gmail' && GmailTransport::isReserved($u->email)) {
             return;
         }
         if ($n->branch_id && $n->permission && ! in_array($n->permission, Access::permissions($u, $n->branch_id), true)) {

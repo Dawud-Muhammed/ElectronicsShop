@@ -2,12 +2,18 @@ import { Head, Link, useForm } from "@inertiajs/react";
 import { useShop } from "../shared";
 import "../../css/identity.css";
 
-export default function Profile({ emailOtp }: { emailOtp: boolean }) {
+export default function Profile({
+    emailOtp,
+    canUseEmailOtp,
+}: {
+    emailOtp: boolean;
+    canUseEmailOtp: boolean;
+}) {
     const { user } = useShop();
     const f = useForm({
         name: user?.name ?? "",
         phone: user?.phone ?? "",
-        email_otp: emailOtp,
+        email_otp: canUseEmailOtp && emailOtp,
         current_password: "",
         password: "",
         password_confirmation: "",
@@ -51,18 +57,27 @@ export default function Profile({ emailOtp }: { emailOtp: boolean }) {
                 </div>
                 <fieldset className="stack">
                     <legend>Sign-in security</legend>
-                    <label className="identity-check">
-                        <input
-                            type="checkbox"
-                            checked={f.data.email_otp}
-                            onChange={(e) => f.setData("email_otp", e.target.checked)}
-                        />
-                        Always request an email code at sign-in
-                    </label>
-                    <p className="identity-note">
-                        Owner and payment approvals require a sign-in code regardless of this
-                        preference. Changing security settings signs you out on all devices.
-                    </p>
+                    {canUseEmailOtp ? (
+                        <>
+                            <label className="identity-check">
+                                <input
+                                    type="checkbox"
+                                    checked={f.data.email_otp}
+                                    onChange={(e) => f.setData("email_otp", e.target.checked)}
+                                />
+                                Always request an email code at sign-in
+                            </label>
+                            <p className="identity-note">
+                                Owner and payment approvals require a sign-in code regardless of this
+                                preference.
+                            </p>
+                        </>
+                    ) : (
+                        <p className="identity-note">
+                            This demo account uses an example address that cannot receive sign-in codes.
+                        </p>
+                    )}
+                    <p className="identity-note">Changing security settings signs you out on all devices.</p>
                     <div className="grid2">
                         <label>
                             New password (optional)

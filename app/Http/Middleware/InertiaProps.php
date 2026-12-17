@@ -21,6 +21,7 @@ class InertiaProps extends Middleware
         $active = collect($rows)->firstWhere('id', $current);
 
         return array_merge(parent::share($r), [
+            'canTestMail' => $u?->kind === 'owner' && config('mail.default') === 'gmail',
             'user' => $u?->only(['id', 'name', 'kind', 'phone', 'email']),
             'branches' => in_array('branches.switch', $grants) ? $rows : ($active ? [$active] : []),
             'branch' => $active, 'permissions' => $grants, 'locale' => 'en', 'storeBranch' => (int) session('store_branch'), 'shops' => fn () => DB::table('branches')->where('active', true)->orderBy('id')->get(['id', 'name']),
