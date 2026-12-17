@@ -2,7 +2,7 @@ import { SerialInputs } from "./SerialInputs";
 import { useEffect, useState, type ReactNode, type FormEvent } from "react";
 import { Head, Link, router } from "@inertiajs/react";
 import { ArrowLeft, Clock, FileText, MapPin, Printer, ShieldCheck } from "lucide-react";
-import { etb as money, useShop, bag, saveBag } from "../shared";
+import { etb as money, useShop, bag, saveBag, hasBranchPhone } from "../shared";
 import "../../css/commerce.css";
 
 function localDate(v: string, zone: string) {
@@ -281,7 +281,10 @@ export default function Sale({
                         )}
                         <div className="row">
                             <MapPin size={17} />
-                            {shop.address} · <a href={"tel:" + shop.phone}>{shop.phone}</a>
+                            {shop.address}
+                            {hasBranchPhone(shop.phone) && (
+                                <a href={"tel:" + shop.phone}>{shop.phone}</a>
+                            )}
                         </div>
                         {o.handover && (
                             <p>

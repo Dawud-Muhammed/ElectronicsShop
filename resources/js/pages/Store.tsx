@@ -14,7 +14,7 @@ import {
     ArrowUpRight,
     X,
 } from "lucide-react";
-import { useShop, etb, saveBag } from "../shared";
+import { useShop, etb, saveBag, hasBranchPhone } from "../shared";
 import { type Props, type Store, type Location, checkout, useStore, pageOf } from "../store/model";
 import { Row, Section, Hero, Categories, Empty, ItemArt } from "../store/Showcase";
 import { Browse, Compare, Detail } from "../store/Browse";
@@ -247,7 +247,7 @@ function Info({ data, s }: { data: Props; s: Store }) {
                                 <Mail size={18} /> {brand.email}
                             </a>
                         )}
-                        {brand.phone && (
+                        {hasBranchPhone(brand.phone) && (
                             <a href={"tel:" + brand.phone}>
                                 <Phone size={18} /> {brand.phone}
                             </a>
@@ -278,9 +278,11 @@ function Office({ b, s }: { b: Location; s: Store }) {
             <span>
                 <MapPin /> {b.address}
             </span>
-            <a href={"tel:" + b.phone}>
-                <Phone /> {b.phone}
-            </a>
+            {hasBranchPhone(b.phone) && (
+                <a href={"tel:" + b.phone}>
+                    <Phone /> {b.phone}
+                </a>
+            )}
             <span>
                 <Clock /> {b.opens_at.slice(0, 5)} – {b.closes_at.slice(0, 5)}{" "}
                 {off?.length

@@ -26,6 +26,17 @@ export function useShop() {
         can: (key: string) => props.permissions.includes(key),
     };
 }
+export function hasBranchPhone(phone?: string) {
+    // These two numbers come from the sample branches in IdentitySeeder.
+    return (
+        !!phone &&
+        phone !== "Set phone" &&
+        !(
+            document.body.hasAttribute("data-demo") &&
+            ["+251900000000", "+251900000001"].includes(phone)
+        )
+    );
+}
 let currentCurrency = "ETB";
 export function setCurrency(code: string) {
     currentCurrency = code || "ETB";

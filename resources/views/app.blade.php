@@ -21,7 +21,7 @@
  @vite('resources/js/app.tsx')
  @inertiaHead
 </head>
-<body>
+<body @if(app()->environment('demo', 'local', 'testing')) data-demo @endif>
 @inertia
 @if($meta && !$meta['private'])
 <noscript><h1>{{ $meta['title'] }}</h1><p>{{ $meta['description'] }}</p>

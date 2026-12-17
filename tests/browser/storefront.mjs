@@ -27,6 +27,12 @@ try {
             await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
             "Layout overflow on " + p.url(),
         );
+    await p.goto("/contact");
+    await p.getByRole("heading", { name: "Contact us" }).waitFor();
+    assert.equal(
+        await p.locator('a[href="tel:+251900000000"], a[href="tel:+251900000001"]').count(),
+        0,
+    );
     await p.goto("/");
     await click("Orange");
     assert.equal(await p.locator('footer a[href="/staff/login"]').count(), 0);
